@@ -1,8 +1,8 @@
 // Contact details: change these and they update everywhere on the page.
 const CONFIG = {
-  whatsapp: "910000000000", // country code + number, digits only
-  phoneDisplay: "+91 00000 00000",
-  email: "hello@eventsbydeepthi.com",
+  whatsapp: "918328471080", // country code + number, digits only
+  phoneDisplay: "+91 83284 71080",
+  email: "deepthi97b@gmail.com",
 };
 
 const $ = (s) => document.querySelector(s);
