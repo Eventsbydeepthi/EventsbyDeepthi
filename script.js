@@ -60,3 +60,6 @@ $("#enquiryForm").addEventListener("submit", (e) => {
   ].filter(Boolean);
   window.open(`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(lines.join("\n"))}`, "_blank", "noopener");
 });
+
+// Some browsers skip autoplay; start the muted videos ourselves
+$$("video[autoplay]").forEach((v) => { v.muted = true; v.play().catch(() => {}); });

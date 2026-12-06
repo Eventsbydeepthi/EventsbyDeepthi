@@ -207,3 +207,14 @@ h2 { font-size: clamp(2.1rem, 4.2vw, 3.2rem); color: var(--plum); }
   .reveal { opacity: 1; transform: none; transition: none; }
   html { scroll-behavior: auto; }
 }
+
+/* video reels */
+.reels { text-align: center; }
+.reels__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.6rem; max-width: 1000px; margin: 0 auto; }
+.reels video { width: 100%; aspect-ratio: 9/16; object-fit: cover; border-radius: 18px; border: 6px solid #fff; box-shadow: 0 14px 30px rgba(74,24,56,.18); background: var(--peach); }
+.reels video:nth-child(1) { transform: rotate(-2deg); }
+.reels video:nth-child(3) { transform: rotate(2deg); }
+@media (max-width: 700px) {
+  .reels__grid { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 70vw; overflow-x: auto; scroll-snap-type: x mandatory; padding: 1rem 0 2rem; }
+  .reels video { scroll-snap-align: center; transform: none !important; }
+}
