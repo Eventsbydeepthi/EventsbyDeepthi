@@ -12,7 +12,7 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Jost:wght@300;400;500&family=Caveat:wght@500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
+<body data-page="ivory">
 
   <header class="nav" id="nav">
     <a href="#top" class="nav__logo">Events by Deepthi</a>
@@ -31,9 +31,9 @@
     <section class="hero">
       <video class="hero__img" autoplay muted loop playsinline poster="assets/hero-poster.jpg" aria-label="Floral stage decorated by Events by Deepthi"><source src="assets/hero.mp4" type="video/mp4" /></video>
       <div class="hero__content">
-        <h1>Weddings and celebrations,<br/>planned with care.</h1>
-        <p>We plan, decorate and run weddings, sangeets, birthdays and company events, so you can relax and enjoy the day with your family.</p>
-        <div class="hero__actions">
+        <h1><span class="line"><span>Weddings and celebrations,</span></span><span class="line"><span>planned with care.</span></span></h1>
+        <p class="hero__fade">We plan, decorate and run weddings, sangeets, birthdays and company events, so you can relax and enjoy the day with your family.</p>
+        <div class="hero__actions hero__fade">
           <a href="#contact" class="btn btn--solid">Talk to us</a>
           <a href="#gallery" class="btn btn--line">See our work</a>
         </div>
@@ -41,7 +41,7 @@
       <div class="garland" aria-hidden="true"></div>
     </section>
 
-    <section class="about section" id="about">
+    <section data-theme="ivory" class="about section" id="about">
       <div class="about__grid">
         <div class="about__photos">
           <span class="tape" aria-hidden="true"></span>
@@ -58,43 +58,43 @@
       </div>
     </section>
 
-    <section class="services section" id="services">
+    <section data-theme="sand" class="services section" id="services">
       <h2 class="section__title reveal">What we do</h2>
       <div class="services__grid">
         <article class="card">
-          <img src="assets/service-weddings.jpg" alt="Pink and white floral wedding stage with peacocks" loading="lazy" />
+          <div class="card__img reveal-img"><img src="assets/service-weddings.jpg" alt="Pink and white floral wedding stage with peacocks" loading="lazy" /></div>
           <h3>Weddings</h3>
           <p>Full planning or just the décor. Mandap, reception, guest coordination and the day itself.</p>
         </article>
         <article class="card">
-          <img src="assets/service-haldi.jpg" alt="Haldi stage with garland canopy and palm backdrop" loading="lazy" />
+          <div class="card__img reveal-img"><img src="assets/service-haldi.jpg" alt="Haldi stage with garland canopy and palm backdrop" loading="lazy" /></div>
           <h3>Sangeet, Mehendi &amp; Haldi</h3>
           <p>Stage, lighting, seating and colours for each function, so every day of the wedding feels different.</p>
         </article>
         <article class="card">
-          <img src="assets/service-birthdays.jpg" alt="Gold sequin birthday backdrop with neon sign" loading="lazy" />
+          <div class="card__img reveal-img"><img src="assets/service-birthdays.jpg" alt="Gold sequin birthday backdrop with neon sign" loading="lazy" /></div>
           <h3>Birthdays</h3>
           <p>First birthdays, surprise parties, 50th and 60th celebrations. Themes, cakes, balloons, games.</p>
         </article>
         <article class="card">
-          <img src="assets/service-corporate.jpg" alt="Graduation event stage" loading="lazy" />
+          <div class="card__img reveal-img"><img src="assets/service-corporate.jpg" alt="Graduation event stage" loading="lazy" /></div>
           <h3>Corporate events</h3>
           <p>Annual days, award nights, product launches and team offsites.</p>
         </article>
         <article class="card">
-          <img src="assets/service-pooja.jpg" alt="Pooja backdrop with marigold strings and brass lamps" loading="lazy" />
+          <div class="card__img reveal-img"><img src="assets/service-pooja.jpg" alt="Pooja backdrop with marigold strings and brass lamps" loading="lazy" /></div>
           <h3>Smaller occasions</h3>
           <p>Engagements, baby showers, anniversaries, house-warmings and poojas.</p>
         </article>
         <article class="card">
-          <img src="assets/service-decor.jpg" alt="Pink sofa with pampas and floral styling" loading="lazy" />
+          <div class="card__img reveal-img"><img src="assets/service-decor.jpg" alt="Pink sofa with pampas and floral styling" loading="lazy" /></div>
           <h3>Décor only</h3>
           <p>Already have everything else sorted? We can just do the flowers, lights and backdrops.</p>
         </article>
       </div>
     </section>
 
-    <section class="gallery" id="gallery">
+    <section data-theme="clay" class="gallery" id="gallery">
       <div class="gallery__sticky">
         <div class="gallery__intro">
           <h2>Some of our work</h2>
@@ -115,16 +115,16 @@
       </div>
     </section>
 
-    <section class="reels section" id="videos">
+    <section data-theme="rose" class="reels section" id="videos">
       <h2 class="section__title reveal">See it in motion</h2>
       <div class="reels__grid">
-        <video class="reveal" autoplay muted loop playsinline preload="metadata" poster="assets/reel-birthday-poster.jpg"><source src="assets/reel-birthday.mp4" type="video/mp4" /></video>
-        <video class="reveal" autoplay muted loop playsinline preload="metadata" poster="assets/reel-lights-poster.jpg"><source src="assets/reel-lights.mp4" type="video/mp4" /></video>
-        <video class="reveal" autoplay muted loop playsinline preload="metadata" poster="assets/reel-stage-poster.jpg"><source src="assets/reel-stage.mp4" type="video/mp4" /></video>
+        <div class="reveal-img"><video autoplay muted loop playsinline preload="metadata" poster="assets/reel-birthday-poster.jpg"><source src="assets/reel-birthday.mp4" type="video/mp4" /></video></div>
+        <div class="reveal-img"><video autoplay muted loop playsinline preload="metadata" poster="assets/reel-lights-poster.jpg"><source src="assets/reel-lights.mp4" type="video/mp4" /></video></div>
+        <div class="reveal-img"><video autoplay muted loop playsinline preload="metadata" poster="assets/reel-stage-poster.jpg"><source src="assets/reel-stage.mp4" type="video/mp4" /></video></div>
       </div>
     </section>
 
-    <section class="steps section">
+    <section data-theme="ivory" class="steps section">
       <h2 class="section__title reveal">How it works</h2>
       <div class="steps__grid">
         <div class="reveal"><h3>1. We meet</h3><p>Call us or drop by. Tell us the date, rough guest count, budget and what you have in mind.</p></div>
@@ -134,7 +134,7 @@
       </div>
     </section>
 
-    <section class="reviews section" id="reviews">
+    <section data-theme="sage" class="reviews section" id="reviews">
       <h2 class="section__title reveal">What families say</h2>
       <div class="reviews__grid">
         <blockquote class="reveal">
@@ -152,7 +152,7 @@
       </div>
     </section>
 
-    <section class="contact section" id="contact">
+    <section data-theme="sand" class="contact section" id="contact">
       <div class="contact__grid">
         <div class="contact__text reveal">
           <h2>Planning something?</h2>
