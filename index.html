@@ -3,267 +3,182 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Events by Deepthi — Celebrations, Crafted Unforgettable</title>
-  <meta name="description" content="Events by Deepthi designs and produces luxury weddings, sangeets, birthdays, corporate galas and intimate celebrations. Every detail, handled." />
+  <title>Events by Deepthi | Wedding &amp; Event Planner</title>
+  <meta name="description" content="Events by Deepthi plans and decorates weddings, sangeets, birthdays and corporate events." />
   <meta property="og:title" content="Events by Deepthi" />
-  <meta property="og:description" content="Celebrations, crafted unforgettable." />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>" />
+  <meta property="og:description" content="Wedding and event planning, décor and coordination." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
-  <!-- Preloader -->
-  <div class="loader" id="loader">
-    <div class="loader__inner">
-      <span class="loader__mark">✦</span>
-      <span class="loader__word">Events by Deepthi</span>
-      <span class="loader__bar"><i></i></span>
-    </div>
-  </div>
-
-  <!-- Custom cursor -->
-  <div class="cursor" id="cursor"></div>
-  <div class="cursor-dot" id="cursorDot"></div>
-
-  <!-- Nav -->
   <header class="nav" id="nav">
-    <a href="#top" class="nav__logo">Events <em>by</em> Deepthi</a>
+    <a href="#top" class="nav__logo">Events by Deepthi</a>
     <nav class="nav__links" id="navLinks">
-      <a href="#about">Story</a>
-      <a href="#services">Experiences</a>
-      <a href="#gallery">Gallery</a>
-      <a href="#process">Process</a>
-      <a href="#love">Love Notes</a>
-      <a href="#contact" class="nav__cta">Plan Your Event</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#gallery">Our Work</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact" class="nav__cta">Contact</a>
     </nav>
     <button class="nav__burger" id="burger" aria-label="Open menu"><span></span><span></span></button>
   </header>
 
   <main id="top">
 
-    <!-- Hero -->
     <section class="hero">
-      <div class="hero__media">
-        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2000&q=80" alt="Elegant wedding celebration" />
-      </div>
-      <div class="hero__veil"></div>
-      <div class="hero__glow"></div>
+      <img class="hero__img" src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2000&q=80" alt="Wedding celebration" />
       <div class="hero__content">
-        <p class="eyebrow reveal">Luxury Event Design &amp; Production</p>
-        <h1 class="hero__title">
-          <span class="line"><span>We don't plan</span></span>
-          <span class="line"><span><em>events.</em></span></span>
-          <span class="line"><span>We craft <span class="shimmer">memories.</span></span></span>
-        </h1>
-        <p class="hero__sub reveal">Weddings, sangeets, milestone birthdays and corporate galas — designed down to the last petal, so all you have to do is show up and shine.</p>
-        <div class="hero__actions reveal">
-          <a href="#contact" class="btn btn--gold magnetic"><span>Start Planning</span></a>
-          <a href="#gallery" class="btn btn--ghost magnetic"><span>See Our Work</span></a>
+        <h1>Weddings and celebrations,<br/>planned with care.</h1>
+        <p>We plan, decorate and run weddings, sangeets, birthdays and company events, so you can relax and enjoy the day with your family.</p>
+        <div class="hero__actions">
+          <a href="#contact" class="btn btn--solid">Talk to us</a>
+          <a href="#gallery" class="btn btn--line">See our work</a>
         </div>
       </div>
-      <a href="#about" class="hero__scroll" aria-label="Scroll down"><span>Scroll</span><i></i></a>
     </section>
 
-    <!-- Marquee -->
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee__track">
-        <span>Weddings</span><b>✦</b><span>Sangeet</span><b>✦</b><span>Mehendi</span><b>✦</b><span>Haldi</span><b>✦</b><span>Birthdays</span><b>✦</b><span>Corporate Galas</span><b>✦</b><span>Baby Showers</span><b>✦</b><span>Anniversaries</span><b>✦</b>
-        <span>Weddings</span><b>✦</b><span>Sangeet</span><b>✦</b><span>Mehendi</span><b>✦</b><span>Haldi</span><b>✦</b><span>Birthdays</span><b>✦</b><span>Corporate Galas</span><b>✦</b><span>Baby Showers</span><b>✦</b><span>Anniversaries</span><b>✦</b>
-      </div>
-    </div>
-
-    <!-- About -->
     <section class="about section" id="about">
       <div class="about__grid">
-        <div class="about__images">
-          <figure class="about__img about__img--a parallax" data-speed="0.08">
-            <img src="https://images.unsplash.com/photo-1478146896981-b80fe463b330?auto=format&fit=crop&w=900&q=80" alt="Bride in a flowing gown" loading="lazy" />
-          </figure>
-          <figure class="about__img about__img--b parallax" data-speed="-0.06">
-            <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=700&q=80" alt="Floral wedding detail" loading="lazy" />
-          </figure>
-          <div class="about__badge">
-            <svg viewBox="0 0 200 200"><defs><path id="circ" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs><text><textPath href="#circ">✦ every detail · every emotion · every moment </textPath></text></svg>
-            <span>✦</span>
-          </div>
+        <div class="about__photos">
+          <img class="about__main" src="https://images.unsplash.com/photo-1478146896981-b80fe463b330?auto=format&fit=crop&w=900&q=80" alt="Bride in a flowing gown" loading="lazy" />
+          <img class="about__small" src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=600&q=80" alt="Couple holding hands" loading="lazy" />
         </div>
-        <div class="about__text">
-          <p class="eyebrow reveal">Our Story</p>
-          <h2 class="title reveal">Hello, I'm <em>Deepthi.</em><br/>I make magic for a living.</h2>
-          <p class="reveal">What started as decorating for family functions became an obsession with the feeling a room gives you the moment you walk in — the light, the flowers, the music, the people. Today, Events by Deepthi brings that feeling to every celebration we touch.</p>
-          <p class="reveal">From a cosy 30-guest haldi to a 1,000-guest grand wedding, we handle concept, décor, vendors, logistics and the day-of chaos — so you can actually be present for your own moment.</p>
-          <div class="signature reveal">Deepthi</div>
+        <div class="about__text reveal">
+          <h2>Hi, I'm Deepthi.</h2>
+          <p>I started out helping friends and family with their functions, sorting out the flowers, chasing the caterer, making sure the stage was ready before the guests walked in. People kept asking me to do it again, so I made it my job.</p>
+          <p>Today we're a small team that handles everything from the first idea to the last guest leaving: décor, venues, vendors, timings, and all the running around on the day.</p>
+          <p>Big wedding or a small get-together at home, we give it the same attention.</p>
         </div>
       </div>
     </section>
 
-    <!-- Stats -->
-    <section class="stats">
-      <div class="stat"><strong class="count" data-to="500">0</strong><sup>+</sup><span>Events Delivered</span></div>
-      <div class="stat"><strong class="count" data-to="120">0</strong><sup>+</sup><span>Weddings Styled</span></div>
-      <div class="stat"><strong class="count" data-to="80">0</strong><sup>+</sup><span>Trusted Vendors</span></div>
-      <div class="stat"><strong class="count" data-to="100">0</strong><sup>%</sup><span>Happy Tears</span></div>
-    </section>
-
-    <!-- Services -->
     <section class="services section" id="services">
-      <div class="section__head">
-        <p class="eyebrow reveal">Experiences</p>
-        <h2 class="title reveal">Whatever you're celebrating,<br/><em>we'll make it legendary.</em></h2>
-      </div>
+      <h2 class="section__title reveal">What we do</h2>
       <div class="services__grid">
-        <article class="card tilt">
-          <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=80" alt="Wedding reception" loading="lazy" />
-          <div class="card__body">
-            <span class="card__num">01</span>
-            <h3>Weddings</h3>
-            <p>Mandap to reception — full design, décor, vendor management and flawless day-of coordination.</p>
-          </div>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=80" alt="Decorated wedding table" loading="lazy" />
+          <h3>Weddings</h3>
+          <p>Full planning or just the décor. Mandap, reception, guest coordination and the day itself.</p>
         </article>
-        <article class="card tilt">
-          <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=900&q=80" alt="Sangeet night party" loading="lazy" />
-          <div class="card__body">
-            <span class="card__num">02</span>
-            <h3>Sangeet &amp; Mehendi</h3>
-            <p>Stages, lights, choreography slots and colour palettes that turn the pre-wedding into the main event.</p>
-          </div>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=900&q=80" alt="Sangeet night" loading="lazy" />
+          <h3>Sangeet, Mehendi &amp; Haldi</h3>
+          <p>Stage, lighting, seating and colours for each function, so every day of the wedding feels different.</p>
         </article>
-        <article class="card tilt">
-          <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=900&q=80" alt="Birthday celebration" loading="lazy" />
-          <div class="card__body">
-            <span class="card__num">03</span>
-            <h3>Birthdays &amp; Milestones</h3>
-            <p>First birthdays, sweet sixteens, 50th surprises — themed, playful and impossibly photogenic.</p>
-          </div>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=900&q=80" alt="Birthday balloons" loading="lazy" />
+          <h3>Birthdays</h3>
+          <p>First birthdays, surprise parties, 50th and 60th celebrations. Themes, cakes, balloons, games.</p>
         </article>
-        <article class="card tilt">
+        <article class="card">
           <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=900&q=80" alt="Corporate event" loading="lazy" />
-          <div class="card__body">
-            <span class="card__num">04</span>
-            <h3>Corporate Events</h3>
-            <p>Launches, offsites, award nights and annual days, produced with brand polish and zero drama.</p>
-          </div>
+          <h3>Corporate events</h3>
+          <p>Annual days, award nights, product launches and team offsites.</p>
         </article>
-        <article class="card tilt">
-          <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=900&q=80" alt="Couple holding hands with rings" loading="lazy" />
-          <div class="card__body">
-            <span class="card__num">05</span>
-            <h3>Intimate Gatherings</h3>
-            <p>Baby showers, anniversaries, proposals and house-warmings with a boutique, personal touch.</p>
-          </div>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=900&q=80" alt="Couple with rings" loading="lazy" />
+          <h3>Smaller occasions</h3>
+          <p>Engagements, baby showers, anniversaries, house-warmings and poojas.</p>
         </article>
-        <article class="card tilt">
-          <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=900&q=80" alt="Decor styling" loading="lazy" />
-          <div class="card__body">
-            <span class="card__num">06</span>
-            <h3>Décor &amp; Styling</h3>
-            <p>Already have a planner? Hire us just for florals, lighting, backdrops and tablescapes.</p>
-          </div>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=900&q=80" alt="Event décor" loading="lazy" />
+          <h3>Décor only</h3>
+          <p>Already have everything else sorted? We can just do the flowers, lights and backdrops.</p>
         </article>
       </div>
     </section>
 
-    <!-- Gallery (horizontal scroll) -->
     <section class="gallery" id="gallery">
       <div class="gallery__sticky">
         <div class="gallery__intro">
-          <p class="eyebrow">The Gallery</p>
-          <h2 class="title">Moments we're<br/><em>obsessed</em> with.</h2>
-          <p class="muted">Keep scrolling →</p>
+          <h2>Some of our work</h2>
+          <p>A few moments from events we've done.</p>
         </div>
         <div class="gallery__track" id="galleryTrack">
-          <figure><img src="https://images.unsplash.com/photo-1469371670807-013ccf25f16a?auto=format&fit=crop&w=900&q=80" alt="Wedding couple" loading="lazy" /><figcaption>The Golden Vows</figcaption></figure>
-          <figure><img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=900&q=80" alt="Party lights" loading="lazy" /><figcaption>Neon Sangeet Night</figcaption></figure>
-          <figure><img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=900&q=80" alt="Couple portrait" loading="lazy" /><figcaption>Sunset Reception</figcaption></figure>
-          <figure><img src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?auto=format&fit=crop&w=900&q=80" alt="Crowd celebrating" loading="lazy" /><figcaption>Corporate Gala '25</figcaption></figure>
-          <figure><img src="https://images.unsplash.com/photo-1478146896981-b80fe463b330?auto=format&fit=crop&w=900&q=80" alt="Bridal portrait" loading="lazy" /><figcaption>Bridal Portraits</figcaption></figure>
-          <figure><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=80" alt="Wedding ceremony" loading="lazy" /><figcaption>Garden Pheras</figcaption></figure>
+          <figure><img src="https://images.unsplash.com/photo-1469371670807-013ccf25f16a?auto=format&fit=crop&w=900&q=80" alt="Wedding couple" loading="lazy" /><figcaption>Wedding</figcaption></figure>
+          <figure><img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=900&q=80" alt="Sangeet with lights" loading="lazy" /><figcaption>Sangeet night</figcaption></figure>
+          <figure><img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=900&q=80" alt="Couple portrait" loading="lazy" /><figcaption>Reception</figcaption></figure>
+          <figure><img src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?auto=format&fit=crop&w=900&q=80" alt="Crowd at a company party" loading="lazy" /><figcaption>Company party</figcaption></figure>
+          <figure><img src="https://images.unsplash.com/photo-1478146896981-b80fe463b330?auto=format&fit=crop&w=900&q=80" alt="Bridal portrait" loading="lazy" /><figcaption>Bridal shoot</figcaption></figure>
+          <figure><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=80" alt="Outdoor ceremony" loading="lazy" /><figcaption>Garden ceremony</figcaption></figure>
         </div>
       </div>
     </section>
 
-    <!-- Process -->
-    <section class="process section" id="process">
-      <div class="section__head">
-        <p class="eyebrow reveal">How It Works</p>
-        <h2 class="title reveal">From first call to<br/><em>last dance.</em></h2>
+    <section class="steps section">
+      <h2 class="section__title reveal">How it works</h2>
+      <div class="steps__grid">
+        <div class="reveal"><h3>1. We meet</h3><p>Call us or drop by. Tell us the date, rough guest count, budget and what you have in mind.</p></div>
+        <div class="reveal"><h3>2. We plan</h3><p>We share ideas, photos and a clear quote. Change whatever you like until it feels right.</p></div>
+        <div class="reveal"><h3>3. We set it up</h3><p>We book the vendors, keep track of the details and keep you updated along the way.</p></div>
+        <div class="reveal"><h3>4. You enjoy it</h3><p>On the day our team is there from setup to pack-up. You just be with your guests.</p></div>
       </div>
-      <ol class="process__list">
-        <li class="reveal"><span>01</span><h3>Let's Talk</h3><p>A relaxed chat (chai on us) about your vision, guest list, budget and vibe.</p></li>
-        <li class="reveal"><span>02</span><h3>Design the Dream</h3><p>Moodboards, colour stories, layouts and a clear, honest quote — no surprises.</p></li>
-        <li class="reveal"><span>03</span><h3>We Handle It All</h3><p>Venues, vendors, décor, entertainment, timelines. You get updates, not headaches.</p></li>
-        <li class="reveal"><span>04</span><h3>You Celebrate</h3><p>On the day, our crew runs the show while you soak in every single second.</p></li>
-      </ol>
     </section>
 
-    <!-- Testimonials -->
-    <section class="love section" id="love">
-      <p class="eyebrow reveal">Love Notes</p>
-      <div class="love__slider" id="loveSlider">
-        <blockquote class="love__slide is-active">
-          <p>"Our guests are still talking about the sangeet. Deepthi took our messy Pinterest board and turned it into something we couldn't have imagined."</p>
-          <cite>— Ananya &amp; Rahul, Wedding</cite>
+    <section class="reviews section" id="reviews">
+      <h2 class="section__title reveal">What families say</h2>
+      <div class="reviews__grid">
+        <blockquote class="reveal">
+          <p>Deepthi and team handled our sangeet and wedding. Everything was on time and the décor was exactly what we wanted. My parents didn't have to worry about a thing.</p>
+          <cite>Ananya, wedding</cite>
         </blockquote>
-        <blockquote class="love__slide">
-          <p>"I didn't lift a finger for my mom's 60th. Every detail was perfect and she cried happy tears the whole night."</p>
-          <cite>— Priya S., Milestone Birthday</cite>
+        <blockquote class="reveal">
+          <p>Booked them for my mother's 60th birthday at short notice. They pulled it off really well and everyone loved the setup.</p>
+          <cite>Priya, birthday</cite>
         </blockquote>
-        <blockquote class="love__slide">
-          <p>"Professional, calm, and ridiculously creative. Our annual awards night has never looked this premium."</p>
-          <cite>— HR Lead, Corporate Gala</cite>
+        <blockquote class="reveal">
+          <p>Very easy to work with. Our annual day looked much better than previous years and the team was calm even when things changed last minute.</p>
+          <cite>Rahul, corporate event</cite>
         </blockquote>
       </div>
-      <div class="love__dots" id="loveDots"><button class="is-active" aria-label="Testimonial 1"></button><button aria-label="Testimonial 2"></button><button aria-label="Testimonial 3"></button></div>
     </section>
 
-    <!-- CTA / Contact -->
     <section class="contact section" id="contact">
-      <div class="contact__bg">
-        <img src="https://images.unsplash.com/photo-1505236858219-8359eb29e329?auto=format&fit=crop&w=2000&q=80" alt="" loading="lazy" />
-      </div>
       <div class="contact__grid">
-        <div class="contact__text">
-          <p class="eyebrow reveal">Let's Create Something Beautiful</p>
-          <h2 class="title title--xl reveal">Your story<br/>deserves a<br/><em class="shimmer">spectacle.</em></h2>
-          <ul class="contact__info reveal">
-            <li><span>Call / WhatsApp</span><a href="tel:+910000000000" data-config="phone">+91 00000 00000</a></li>
+        <div class="contact__text reveal">
+          <h2>Planning something?</h2>
+          <p>Send us a few details and we'll get back to you, usually the same day. Or just call or WhatsApp us.</p>
+          <ul class="contact__info">
+            <li><span>Phone / WhatsApp</span><a href="tel:+910000000000" data-config="phone">+91 00000 00000</a></li>
             <li><span>Email</span><a href="mailto:hello@eventsbydeepthi.com" data-config="email">hello@eventsbydeepthi.com</a></li>
             <li><span>Instagram</span><a href="https://instagram.com/eventsbydeepthi" target="_blank" rel="noopener">@eventsbydeepthi</a></li>
+            <li><span>Visit us</span><a href="https://maps.app.goo.gl/LABbfabftayWVNS78" target="_blank" rel="noopener">Hyderabad, Telangana · Get directions</a></li>
           </ul>
+          <iframe class="contact__map" title="Events by Deepthi on Google Maps" src="https://maps.google.com/maps?q=17.3380087,78.5457853&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
         </div>
         <form class="form reveal" id="enquiryForm">
-          <h3>Tell us about your event</h3>
           <div class="form__row">
-            <label class="field"><input type="text" name="name" required placeholder=" " /><span>Your Name</span></label>
-            <label class="field"><input type="tel" name="phone" required placeholder=" " /><span>Phone</span></label>
+            <label>Name<input type="text" name="name" required /></label>
+            <label>Phone<input type="tel" name="phone" required /></label>
           </div>
           <div class="form__row">
-            <label class="field">
+            <label>Type of event
               <select name="type" required>
-                <option value="" disabled selected hidden></option>
-                <option>Wedding</option><option>Sangeet / Mehendi / Haldi</option><option>Birthday / Milestone</option><option>Corporate Event</option><option>Intimate Gathering</option><option>Décor Only</option><option>Something Else</option>
+                <option value="" disabled selected>Choose one</option>
+                <option>Wedding</option><option>Sangeet / Mehendi / Haldi</option><option>Birthday</option><option>Corporate event</option><option>Engagement / baby shower / other</option><option>Décor only</option>
               </select>
-              <span>Event Type</span>
             </label>
-            <label class="field"><input type="date" name="date" placeholder=" " /><span class="is-up">Event Date</span></label>
+            <label>Date<input type="date" name="date" /></label>
           </div>
-          <label class="field"><input type="number" name="guests" min="1" placeholder=" " /><span>Approx. Guests</span></label>
-          <label class="field"><textarea name="message" rows="3" placeholder=" "></textarea><span>Your dream in a few words</span></label>
-          <button type="submit" class="btn btn--gold btn--full magnetic"><span>Send on WhatsApp ✦</span></button>
-          <p class="form__note">Opens WhatsApp with your details pre-filled. We reply within 24 hours.</p>
+          <label>Number of guests (roughly)<input type="number" name="guests" min="1" /></label>
+          <label>Anything else we should know?<textarea name="message" rows="4"></textarea></label>
+          <button type="submit" class="btn btn--solid">Send on WhatsApp</button>
+          <p class="form__note">This opens WhatsApp with your details filled in.</p>
         </form>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="footer__big">Events <em>by</em> Deepthi</div>
-    <div class="footer__row">
-      <span>© <span id="year"></span> Events by Deepthi. Crafted with love.</span>
-      <span><a href="#top">Back to top ↑</a></span>
+    <div class="footer__inner">
+      <div>
+        <p class="footer__logo">Events by Deepthi</p>
+        <p>Wedding &amp; event planning</p>
+      </div>
+      <p>© <span id="year"></span> Events by Deepthi</p>
     </div>
   </footer>
 
